@@ -1,0 +1,101 @@
+{"instruction":"What is Java?","response":"Java is an object-oriented programming language used to build enterprise applications."}
+{"instruction":"What is Spring Boot?","response":"Spring Boot simplifies Spring application development by providing auto-configuration and embedded servers."}
+{"instruction":"What is Dependency Injection?","response":"Dependency Injection means providing required objects from outside instead of creating them manually."}
+{"instruction":"What is Kafka?","response":"Kafka is a distributed event streaming platform used for real-time data processing."}
+{"instruction":"What is a REST API?","response":"REST API allows communication between applications using HTTP methods such as GET, POST, PUT and DELETE."}
+{"instruction":"What is a microservice?","response":"A microservice is a small, independent service that performs a specific business function."}
+{"instruction":"What is Maven?","response":"Maven is a build automation and dependency management tool for Java projects."}
+{"instruction":"What is Gradle?","response":"Gradle is a flexible build tool used for automating software development processes."}
+{"instruction":"What is Hibernate?","response":"Hibernate is an ORM framework that maps Java objects to database tables."}
+{"instruction":"What is JPA?","response":"JPA is a Java specification for managing relational data in Java applications."}
+{"instruction":"What is an interface in Java?","response":"An interface defines a contract that classes can implement."}
+{"instruction":"What is inheritance?","response":"Inheritance allows a class to acquire properties and methods from another class."}
+{"instruction":"What is polymorphism?","response":"Polymorphism allows objects to take multiple forms through inheritance and interfaces."}
+{"instruction":"What is encapsulation?","response":"Encapsulation hides internal implementation details and exposes only necessary functionality."}
+{"instruction":"What is abstraction?","response":"Abstraction focuses on essential features while hiding complex implementation details."}
+{"instruction":"What is multithreading?","response":"Multithreading enables concurrent execution of multiple threads within a program."}
+{"instruction":"What is a thread?","response":"A thread is the smallest unit of execution within a process."}
+{"instruction":"What is synchronization in Java?","response":"Synchronization controls access to shared resources in multithreaded applications."}
+{"instruction":"What is the JVM?","response":"JVM is the Java Virtual Machine that executes Java bytecode."}
+{"instruction":"What is the JDK?","response":"JDK is the Java Development Kit used to develop and run Java applications."}
+{"instruction":"What is the JRE?","response":"JRE is the Java Runtime Environment required to run Java applications."}
+{"instruction":"What is exception handling?","response":"Exception handling manages runtime errors to prevent application crashes."}
+{"instruction":"What is a checked exception?","response":"A checked exception must be handled or declared during compilation."}
+{"instruction":"What is an unchecked exception?","response":"An unchecked exception occurs at runtime and is not checked by the compiler."}
+{"instruction":"What is a lambda expression?","response":"A lambda expression provides a concise way to implement functional interfaces."}
+{"instruction":"What is a functional interface?","response":"A functional interface contains exactly one abstract method."}
+{"instruction":"What is the Stream API?","response":"The Stream API processes collections of data using functional programming concepts."}
+{"instruction":"What is Optional in Java?","response":"Optional is a container object used to avoid null pointer exceptions."}
+{"instruction":"What is a collection in Java?","response":"A collection is a framework for storing and manipulating groups of objects."}
+{"instruction":"What is an ArrayList?","response":"ArrayList is a resizable array implementation of the List interface."}
+{"instruction":"What is a LinkedList?","response":"LinkedList is a doubly linked list implementation of the List interface."}
+{"instruction":"What is a HashMap?","response":"HashMap stores key-value pairs and provides fast data retrieval."}
+{"instruction":"What is a HashSet?","response":"HashSet stores unique elements without maintaining insertion order."}
+{"instruction":"What is a TreeMap?","response":"TreeMap stores key-value pairs in sorted order based on keys."}
+{"instruction":"What is a Queue?","response":"A Queue follows the FIFO principle for storing and retrieving elements."}
+{"instruction":"What is a Stack?","response":"A Stack follows the LIFO principle for storing and retrieving elements."}
+{"instruction":"What is SQL?","response":"SQL is a language used to manage and query relational databases."}
+{"instruction":"What is a primary key?","response":"A primary key uniquely identifies each record in a database table."}
+{"instruction":"What is a foreign key?","response":"A foreign key establishes a relationship between two database tables."}
+{"instruction":"What is normalization?","response":"Normalization organizes database data to reduce redundancy and improve integrity."}
+{"instruction":"What is denormalization?","response":"Denormalization improves read performance by introducing controlled redundancy."}
+{"instruction":"What is indexing?","response":"Indexing improves database query performance by creating efficient lookup structures."}
+{"instruction":"What is JDBC?","response":"JDBC is a Java API used to connect and interact with databases."}
+{"instruction":"What is connection pooling?","response":"Connection pooling reuses database connections to improve application performance."}
+{"instruction":"What is Docker?","response":"Docker is a containerization platform used to package and deploy applications."}
+{"instruction":"What is Kubernetes?","response":"Kubernetes is a container orchestration platform for managing containerized applications."}
+{"instruction":"What is a container?","response":"A container packages an application with its dependencies for consistent deployment."}
+{"instruction":"What is CI/CD?","response":"CI/CD automates code integration, testing, and deployment processes."}
+{"instruction":"What is Jenkins?","response":"Jenkins is an automation server used for continuous integration and deployment."}
+{"instruction":"What is Git?","response":"Git is a distributed version control system for tracking code changes."}
+{"instruction":"What is GitHub?","response":"GitHub is a platform for hosting and collaborating on Git repositories."}
+{"instruction":"What is a branch in Git?","response":"A branch is an independent line of development in a Git repository."}
+{"instruction":"What is a pull request?","response":"A pull request is a request to merge code changes into another branch."}
+{"instruction":"What is a merge conflict?","response":"A merge conflict occurs when Git cannot automatically combine code changes."}
+{"instruction":"What is unit testing?","response":"Unit testing verifies the behavior of individual components in isolation."}
+{"instruction":"What is JUnit?","response":"JUnit is a popular framework for writing and running Java tests."}
+{"instruction":"What is Mockito?","response":"Mockito is a framework used to create mock objects for testing."}
+{"instruction":"What is Test Driven Development?","response":"TDD is a development approach where tests are written before code."}
+{"instruction":"What is Agile?","response":"Agile is a software development methodology focused on iterative delivery and collaboration."}
+{"instruction":"What is Scrum?","response":"Scrum is an Agile framework for managing complex software projects."}
+{"instruction":"What is a sprint?","response":"A sprint is a fixed-length iteration used in Scrum development."}
+{"instruction":"What is a user story?","response":"A user story describes a software feature from the user's perspective."}
+{"instruction":"What is AWS?","response":"AWS is a cloud computing platform offering infrastructure and application services."}
+{"instruction":"What is EC2?","response":"EC2 is an AWS service that provides scalable virtual servers."}
+{"instruction":"What is S3?","response":"S3 is an AWS object storage service for storing and retrieving data."}
+{"instruction":"What is Lambda in AWS?","response":"AWS Lambda executes code without requiring server management."}
+{"instruction":"What is cloud computing?","response":"Cloud computing provides on-demand access to computing resources over the internet."}
+{"instruction":"What is a load balancer?","response":"A load balancer distributes traffic across multiple servers for reliability and performance."}
+{"instruction":"What is caching?","response":"Caching stores frequently accessed data to improve application performance."}
+{"instruction":"What is Redis?","response":"Redis is an in-memory data store commonly used for caching and messaging."}
+{"instruction":"What is RabbitMQ?","response":"RabbitMQ is a message broker that enables asynchronous communication between services."}
+{"instruction":"What is event-driven architecture?","response":"Event-driven architecture uses events to trigger communication between system components."}
+{"instruction":"What is GraphQL?","response":"GraphQL is a query language for APIs that allows clients to request specific data."}
+{"instruction":"What is OAuth 2.0?","response":"OAuth 2.0 is an authorization framework that enables secure access to resources."}
+{"instruction":"What is JWT?","response":"JWT is a compact token format used for authentication and authorization."}
+{"instruction":"What is authentication?","response":"Authentication verifies the identity of a user or system."}
+{"instruction":"What is authorization?","response":"Authorization determines what actions an authenticated user can perform."}
+{"instruction":"What is CORS?","response":"CORS is a browser security mechanism controlling cross-origin requests."}
+{"instruction":"What is HTTPS?","response":"HTTPS is a secure version of HTTP that encrypts communication using TLS."}
+{"instruction":"What is a design pattern?","response":"A design pattern is a reusable solution to a common software design problem."}
+{"instruction":"What is the Singleton pattern?","response":"Singleton ensures that only one instance of a class exists."}
+{"instruction":"What is the Factory pattern?","response":"Factory pattern creates objects without exposing instantiation logic."}
+{"instruction":"What is the Builder pattern?","response":"Builder pattern constructs complex objects step by step."}
+{"instruction":"What is the Observer pattern?","response":"Observer pattern notifies dependent objects when a subject changes state."}
+{"instruction":"What is system design?","response":"System design involves defining the architecture and components of a software system."}
+{"instruction":"What is scalability?","response":"Scalability is the ability of a system to handle increasing workloads."}
+{"instruction":"What is high availability?","response":"High availability ensures systems remain operational with minimal downtime."}
+{"instruction":"What is fault tolerance?","response":"Fault tolerance enables a system to continue operating despite failures."}
+{"instruction":"What is sharding?","response":"Sharding distributes database data across multiple servers."}
+{"instruction":"What is replication?","response":"Replication creates copies of data across multiple systems for reliability."}
+{"instruction":"What is a message queue?","response":"A message queue enables asynchronous communication between applications."}
+{"instruction":"What is a CDN?","response":"A CDN distributes content across multiple servers to reduce latency."}
+{"instruction":"What is observability?","response":"Observability helps understand system behavior through logs, metrics, and traces."}
+{"instruction":"What is monitoring?","response":"Monitoring tracks system performance and health over time."}
+{"instruction":"What is Prometheus?","response":"Prometheus is an open-source monitoring and alerting toolkit."}
+{"instruction":"What is Grafana?","response":"Grafana is a visualization platform for monitoring metrics and logs."}
+{"instruction":"What is OpenTelemetry?","response":"OpenTelemetry is a framework for collecting traces, metrics, and logs from applications."}
+{"instruction":"What is an API Gateway?","response":"An API Gateway manages and routes API requests to backend services."}
+{"instruction":"What is rate limiting?","response":"Rate limiting restricts the number of requests a client can make within a time period."}
+{"instruction":"What is blue-green deployment?","response":"Blue-green deployment reduces downtime by switching traffic between two environments."}
+{"instruction":"What is canary deployment?","response":"Canary deployment releases changes gradually to a small subset of users first."}
